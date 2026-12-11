@@ -1,0 +1,134 @@
+
+
+:root {
+
+    --principal: #795548;
+    --secundario: #D7CCC8;
+    --fondo: #FFF8F0;
+
+}
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+body {
+
+    background: var(--fondo);
+    font-family: Arial, sans-serif;
+
+}
+
+.navbar {
+
+    background: var(--principal);
+    padding: 18px;
+
+}
+
+.navbar-brand {
+
+    font-weight: bold;
+
+}
+
+.portada {
+
+    background: var(--secundario);
+    padding: 80px 20px;
+
+}
+
+.portada h1 {
+
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: bold;
+
+}
+
+.portada p {
+
+    font-size: 20px;
+
+}
+
+.icono-portada {
+
+    font-size: 75px;
+
+}
+
+.icono-producto {
+
+    background: var(--secundario);
+    font-size: 70px;
+    padding: 35px;
+    text-align: center;
+
+}
+
+.card {
+
+    border: none;
+    border-radius: 18px;
+    overflow: hidden;
+    transition: transform 0.3s;
+
+}
+
+.card:hover {
+
+    transform: translateY(-5px);
+
+}
+
+.card-body {
+
+    padding: 25px;
+
+}
+
+.precio {
+
+    font-weight: bold;
+    margin-bottom: 20px;
+
+}
+
+.btn-personalizado {
+
+    background: var(--principal);
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 10px;
+
+}
+
+.btn-personalizado:hover {
+
+    background: var(--principal);
+    color: white;
+    filter: brightness(0.85);
+
+}
+
+.formulario {
+
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+
+}
+
+footer {
+
+    background: var(--principal);
+    color: white;
+
+}
+
